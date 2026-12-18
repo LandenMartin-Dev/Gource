@@ -33,7 +33,7 @@
 #include "core/ppm.h"
 #include "core/mousecursor.h"
 
-#include "gource_settings.h"
+#include "config.h"
 
 #include "logmill.h"
 

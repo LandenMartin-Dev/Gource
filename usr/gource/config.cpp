@@ -15,7 +15,7 @@
     along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 
-#include "gource_settings.h"
+#include "config.h"
 #include "core/sdlapp.h"
 
 #include <boost/filesystem.hpp>
