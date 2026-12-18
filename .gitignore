@@ -24,3 +24,9 @@ logs/*
 *.d
 .deps
 .dirstamp
+
+# Any test dir are ignored
+test/
+tests/
+*/test
+*/tests

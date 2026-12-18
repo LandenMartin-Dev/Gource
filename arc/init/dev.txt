@@ -1,0 +1,5 @@
+arc/init is an init dir where
+linux/install.sh -- installs gource (in linux)
+windows/install.ps1 -- installs gource (in windows)
+
+and guide.md is for easy user installation process. python/requirements.txt is for python installation stu
